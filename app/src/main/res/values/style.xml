@@ -1,0 +1,12 @@
+<resources>
+  <color name="ink">#152F27</color>
+  <style name="RewindTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+    <item name="android:windowBackground">#F8F6F0</item>
+    <item name="android:windowLightStatusBar">true</item>
+    <item name="android:windowLightNavigationBar">true</item>
+    <item name="android:statusBarColor">#F8F6F0</item>
+    <item name="android:navigationBarColor">#F8F6F0</item>
+    <item name="android:colorAccent">#216453</item>
+    <item name="android:fontFamily">sans</item>
+  </style>
+</resources>
